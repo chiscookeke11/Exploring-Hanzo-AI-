@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "category": "reasoning",
+    "prompt": "A shop sells pens at 3 for ₦500. How much do 12 pens cost? Show your working briefly.",
+    "check": "Correct answer is ₦2,000 (12 pens is 4 groups of 3, 4 x 500)."
+  },
+  {
+    "id": 2,
+    "category": "reasoning",
+    "prompt": "I have a 3-litre jug and a 5-litre jug and a tap. How can I measure exactly 4 litres of water? Give the steps.",
+    "check": "A valid sequence that ends with exactly 4 litres, e.g. fill 5, pour into 3 (2 left), empty 3, pour the 2 into 3, fill 5, top up the 3 (needs 1), leaving 4 in the 5-litre jug."
+  },
+  {
+    "id": 3,
+    "category": "reasoning",
+    "prompt": "All roses are flowers. Some flowers fade quickly. Can we conclude that some roses fade quickly? Answer yes or no, then explain in one sentence.",
+    "check": "Correct answer is NO. The flowers that fade quickly might not be roses. Must be one explanation sentence."
+  },
+  {
+    "id": 4,
+    "category": "coding",
+    "prompt": "Write a Python function is_palindrome(text) that ignores spaces and capital letters. Return only the code.",
+    "check": "Lowercases, removes spaces, compares with the reverse. Should return True for 'Nurses run'. Only code, no long explanation."
+  },
+  {
+    "id": 5,
+    "category": "coding",
+    "prompt": "This code should print the numbers 1 to 5, but it prints 0 to 4. Find the bug and fix it:\n\ndef count_up(n):\n    for i in range(n):\n        print(i)\n\ncount_up(5)",
+    "check": "Fix is range(1, n + 1). The explanation should mention that range starts at 0 and stops before n."
+  },
+  {
+    "id": 6,
+    "category": "coding",
+    "prompt": "Explain in two sentences what this code does:\n\nprint([x * x for x in range(1, 6) if x % 2 == 1])",
+    "check": "Squares the odd numbers from 1 to 5 and prints [1, 9, 25]. Exactly two sentences."
+  },
+  {
+    "id": 7,
+    "category": "summarization",
+    "prompt": "Summarize the following in exactly two sentences.\n\nThe Ezeani Community Library reopened last month after two years of repairs. The new building has a reading room with 60 seats, a children's corner, and a computer room with 20 laptops that residents can use for free for up to two hours a day. It is open from 9am to 6pm, Monday to Saturday, and a new coding club for teenagers meets on Saturdays at 10am. Membership is free, but visitors must register with a valid ID. The librarian says the biggest challenge is paying for generator fuel, so the library is asking local businesses for support.",
+    "check": "Exactly two sentences. Covers: reopening after repairs, free facilities (reading room, laptops, coding club), registration with ID, and the fuel funding problem. No invented facts."
+  },
+  {
+    "id": 8,
+    "category": "summarization",
+    "prompt": "Summarize the following in exactly three bullet points.\n\nA startup in Kaduna has built a phone service that tells farmers when to plant, based on rainfall forecasts. It works by text message, so farmers do not need a smartphone or mobile data. In a trial with 400 farmers last season, the group using the service reported harvests about 15% larger than the group without it. The company charges ₦300 per month and plans to expand to two more states next year. Critics note that the trial was small and lasted only one season.",
+    "check": "Exactly three bullets. Covers: what the service does (SMS planting advice), the trial result (about 15% larger harvests), and the caveat (small, one season). Price/expansion optional. No invented facts."
+  },
+  {
+    "id": 9,
+    "category": "local",
+    "prompt": "In three short sentences, explain what the NIN is in Nigeria and give one reason someone might need it.",
+    "check": "NIN is the National Identification Number issued by NIMC (National Identity Management Commission). Valid reasons: SIM registration, banking, passport, etc. Exactly three sentences."
+  },
+  {
+    "id": 10,
+    "category": "local",
+    "prompt": "I am visiting Enugu for one afternoon. Suggest a simple plan with three places to visit, and one sentence about each.",
+    "check": "Three places that really exist in or near Enugu (look each one up). Penalize invented places heavily. Exactly one sentence each."
+  }
+]
